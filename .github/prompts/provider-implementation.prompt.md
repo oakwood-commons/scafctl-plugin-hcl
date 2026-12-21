@@ -48,7 +48,7 @@ Add or update tests in the same change:
 ## Validate
 
 ~~~bash
-task lint
-task test
-task build
+scafctl run action lint
+scafctl run action test
+scafctl run action build
 ~~~

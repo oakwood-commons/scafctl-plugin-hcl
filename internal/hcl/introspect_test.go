@@ -657,4 +657,3 @@ func TestPlugin_DescribeWhatIf_IntrospectTree(t *testing.T) {
 	assert.Contains(t, desc, "./modules")
 	assert.Contains(t, desc, "depth 2")
 }
-

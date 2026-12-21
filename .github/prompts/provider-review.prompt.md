@@ -42,6 +42,6 @@ Use this prompt when reviewing changes to the **hcl** provider plugin.
 ## Validate
 
 ~~~bash
-task lint
-task test
+scafctl run action lint
+scafctl run action test
 ~~~

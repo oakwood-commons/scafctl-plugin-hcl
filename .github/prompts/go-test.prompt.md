@@ -4,7 +4,7 @@ agent: "go-fixer"
 ---
 Run the Go test suite and report results:
 
-1. Run `task test` (`go test -race -count=1 -shuffle=on ./...`) -- report any failures.
+1. Run `scafctl run action test` (`go test -race -count=1 -shuffle=on -timeout 5m ./...`) -- report any failures.
 2. Run `go test -coverprofile=coverage.out ./...` -- check coverage.
 3. Run `go tool cover -func=coverage.out | tail -1` -- report total coverage.
 4. If failures exist, diagnose the root cause and suggest or apply minimal fixes.

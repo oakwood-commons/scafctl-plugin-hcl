@@ -10,10 +10,10 @@ restructure beyond what the fix requires.
 ## Procedure
 
 1. Reproduce: run the failing command (`go build ./...`, `go vet ./...`,
-   `task lint`, or `task test`).
+   `scafctl run action lint`, or `scafctl run action test`).
 2. Read the full error and the relevant source before editing.
 3. Apply a minimal, surgical fix. Preserve existing behavior and style.
-4. Re-run the failing command to verify, then run `task test` to ensure nothing
+4. Re-run the failing command to verify, then run `scafctl run action test` to ensure nothing
    regressed.
 
 ## Rules

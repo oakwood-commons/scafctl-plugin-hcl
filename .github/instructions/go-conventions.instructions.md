@@ -48,7 +48,7 @@ if err != nil {
 
 ## Secrets and Configuration
 
-- Read secrets from environment variables or injected configuration — never
+- Read secrets from environment variables or injected configuration -- never
   hardcode them.
 - Do not scatter magic strings or numbers through provider logic; use constants
   or configuration.

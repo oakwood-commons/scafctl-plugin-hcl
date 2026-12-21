@@ -43,8 +43,11 @@ searched; `depth: 1` (the default) discovers immediate children.
 ## Run it
 
 ```bash
-# From this directory. Requires the hcl provider installed locally
-# (task publish:local from the repo root).
+# Build and install the hcl provider into the local catalog first (from the repo root):
+#   scafctl run action build
+#   scafctl build plugin --force --name hcl --kind provider --version 99.0.0 --platform "$(go env GOOS)/$(go env GOARCH)=dist/scafctl-plugin-hcl$(go env GOEXE)"
+#
+# Then from this directory:
 scafctl run solution -f solution.yaml -r outputDir=./generated
 ```
 
@@ -64,15 +67,8 @@ of a hard failure.
 ## Test it
 
 The solution ships a functional test (`spec.testing.cases`) that exercises the
-introspect-tree + render-tree stages end-to-end through the real plugin. From the
-repo root:
-
-```bash
-task test:e2e
-```
-
-This installs the plugin into the local catalog and runs the functional tests for
-every example, including:
+introspect-tree + render-tree stages end-to-end through the real plugin. After
+installing the local plugin binary (see above), run from this directory:
 
 ```bash
 scafctl test functional -f solution.yaml --verbose

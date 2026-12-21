@@ -41,7 +41,7 @@ just report the gaps.**
 
 - [ ] Provider `Version` bumped appropriately for breaking changes
 - [ ] No leftover stubs, `TODO`, `panic("not implemented")`, or dead code
-- [ ] `go vet ./...`, `task lint`, and `task test` pass
+- [ ] `go vet ./...`, `scafctl run action lint`, and `scafctl run action test` pass
 
 ## Output
 

@@ -17,8 +17,8 @@ For each approved actionable item (review thread or CI failure):
 ## Phase 2: Verify
 
 1. `go build ./...` and `go vet ./...`
-2. `task test`
-3. `task lint`
+2. `scafctl run action test`
+3. `scafctl run action lint`
 4. Fix any regressions introduced by the changes.
 
 ## Phase 3: Land the changes

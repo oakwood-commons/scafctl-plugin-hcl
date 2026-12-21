@@ -15,6 +15,12 @@ metadata:
     - hcl
     - library
 
+bundle:
+  plugins:
+    - name: hcl
+      kind: provider
+      version: ">=0.1.0"
+
 spec:
   resolvers:
     # ---- Inputs (override with -r key=value) --------------------------------
