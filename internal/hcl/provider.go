@@ -943,7 +943,6 @@ func introspectTreeDepth(inputs map[string]any) (int, error) {
 	return depth, nil
 }
 
-
 func dryRunOutput(operation string, sources []hclSource) *sdkprovider.Output {
 	meta := map[string]any{"mode": "dry-run", "operation": operation}
 	switch operation {
